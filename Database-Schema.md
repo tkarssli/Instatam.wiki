@@ -21,7 +21,7 @@
 | __column name__ | __data type__ |           __details__          |
 |-----------------|:-------------:|:------------------------------:|
 | `id`            |    integer    |      not null, primary key     |
-| `description`   |     string    |                                |
+| `caption`       |     string    |                                |
 | `user_id`       |    integer    | not null, indexed, foreign key |
 | `created_at`    |    datetime   |            not null            |
 | `updated_at`    |    datetime   |            not null            |
