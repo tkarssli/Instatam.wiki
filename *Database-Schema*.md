@@ -1,4 +1,3 @@
-# Database Schema
 ## `users`
 
 | __column name__ | __data type__ |        __details__        |
