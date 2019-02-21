@@ -7,7 +7,7 @@
 | __column name__ | __data type__ |        __details__        |
 |-----------------|:-------------:|:-------------------------:|
 | `id`            |    integer    |   not null, primary key   |
-| `username`      |     string    |     not null, indexed     |
+| `username`      |     string    | not null, indexed, unique |
 | `email`         |     string    | not null, indexed, unique |
 | `password_digest`|     string    |          not null         |
 | `session_token` |     string    | not null, indexed, unique |
@@ -17,7 +17,7 @@
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
-## `images`
+## `posts`
 | __column name__ | __data type__ |           __details__          |
 |-----------------|:-------------:|:------------------------------:|
 | `id`            |    integer    |      not null, primary key     |
@@ -33,12 +33,12 @@
 |-----------------|:-------------:|:------------------------------:|
 | `id`            |    integer    |      not null, primary key     |
 | `user_id`       |    integer    | not null, indexed, foreign key |
-| `image_id`      |    integer    | not null, indexed, foreign key |
+| `post_id`       |    integer    | not null, indexed, foreign key |
 | `created_at`    |    datetime   |            not null            |
 | `updated_at`    |    datetime   |            not null            |
 
 * `user_id` references `users` `id`
-* `image_id` references `images` `id`
+* `post_id` references `posts` `id`
 * index on `[chirp_id, user_id], unique: true`
 * index on `chirp_id, unique: true`
 
@@ -48,12 +48,12 @@
 | `id`            |    integer    |      not null, primary key     |
 | `body`          |     string    |            not null            |
 | `user_id`       |    integer    | not null, indexed, foreign key |
-| `image_id`      |    integer    | not null, indexed, foreign key |
+| `post_id`       |    integer    | not null, indexed, foreign key |
 | `created_at`    |    datetime   |            not null            |
 | `updated_at`    |    datetime   |            not null            |
 
 * `user_id` references `users` `id`
-* `image_id` references `images` `id`
+* `post_id` references `posts` `id`
 
 ## `Follows`
 | __column name__ | __data type__ |           __details__          |
