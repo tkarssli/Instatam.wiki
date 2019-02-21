@@ -21,7 +21,7 @@
 | __column name__ | __data type__ |           __details__          |
 |-----------------|:-------------:|:------------------------------:|
 | `id`            |    integer    |      not null, primary key     |
-| `caption`       |     string    |                                |
+| `caption`       |      text     |                                |
 | `user_id`       |    integer    | not null, indexed, foreign key |
 | `created_at`    |    datetime   |            not null            |
 | `updated_at`    |    datetime   |            not null            |
@@ -39,14 +39,14 @@
 
 * `user_id` references `users` `id`
 * `post_id` references `posts` `id`
-* index on `[chirp_id, user_id], unique: true`
-* index on `chirp_id, unique: true`
+* index on `[post_id, user_id], unique: true`
+* index on `user_id, unique: true`
 
 ## `comments`
 | __column name__ | __data type__ |           __details__          |
 |-----------------|:-------------:|:------------------------------:|
 | `id`            |    integer    |      not null, primary key     |
-| `body`          |     string    |            not null            |
+| `body`          |      text     |            not null            |
 | `user_id`       |    integer    | not null, indexed, foreign key |
 | `post_id`       |    integer    | not null, indexed, foreign key |
 | `created_at`    |    datetime   |            not null            |
@@ -66,3 +66,5 @@
 
 * `user_id` references `users` `id`
 * `follower_id` references `users` `id`
+* index on `[follower_id, user_id], unique: true`
+* index on `user_id, unique: true`
