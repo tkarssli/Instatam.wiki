@@ -1,6 +1,3 @@
-# Instagram Clone
-### By Tamir Karssli
-
 # Database Schema
 ## `users`
 
