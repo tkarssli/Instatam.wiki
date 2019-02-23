@@ -8,7 +8,7 @@
                 email: "tkarssli@gmail.com",
                 followerIds: [2],
                 followIds: [],
-                imageIds: [1],
+                postIds: [1],
                 commentIds: []
             },
             2: {
@@ -17,7 +17,7 @@
                 email: "dorotea@gmail.com",
                 followerIds: [],
                 followIds: [1],
-                imageIds: [],
+                postIds: [],
                 commentIds: [1]
             }
         },
@@ -35,7 +35,7 @@
             1: {
                 id: 1,
                 userId: 2,
-                imageId: 1,
+                postId: 1,
             }
 
         },
@@ -44,7 +44,8 @@
                 id: 1,
                 body: "This picture is so amazing because its a picture of Tamir",
                 userId: 2,
-                imageId: 1
+                postId: 1,
+                sequenceId: 1
             }
 
 
@@ -68,7 +69,7 @@
     errors: {
         signup: ["Username is already taken", "Password is too short"]
         login: ["Incorrect username/password combination"],
-        imageForm: ["Image must be provided"],  
+        postForm: ["Image must be provided"],  
         commentForm: ["Comment body must not be blank"],  
 
     }
