@@ -52,7 +52,7 @@
         follows: {
             1: {
                 id: 1,
-                userId: 1,
+                followeeId: 1,
                 followerId: 2
             }
 
