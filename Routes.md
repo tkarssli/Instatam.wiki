@@ -2,7 +2,7 @@
 
 # HTML
 
-# `/login`
+## `/login`
 
 `GET /` `StaticPagesController#root`
 
