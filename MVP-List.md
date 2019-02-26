@@ -11,20 +11,26 @@
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-### 4. Comments + Likes (3/04/2019, 2 days)
-* Logged In Users can comment or like a post
-* Like and Comment count are displayed for each post
+### 4. Comments (3/04/2019, 1 day)
+* Logged In Users can comment on a post
+* Comment counts are displayed for each post
 * Adequate styling
 * Smooth bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-### 5. Follows + Feed (3/06/2019, 2 days)
+### 5. Likes (3/04/2019, 1 day)
+* Logged In Users can like a post
+* Like counts are displayed for each post
+* Adequate styling
+* Smooth bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+### 6. Follows + Feed (3/06/2019, 2 days)
 * Users can follow other users
 * Users have a feed of followers posts
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-### 6. Hashtags/Search (3/08/2019, 1 day)
+### 7. Production README (3/08/2019, 0.5 days)
+### 8. Hashtags/Search (Bonus Feature)
 * Basic search feature allowing for images to be searched based on hashtags
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-### 7. Production README (3/08/2019, 0.5 days)
