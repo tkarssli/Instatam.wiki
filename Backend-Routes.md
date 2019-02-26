@@ -14,7 +14,7 @@
 
 * `GET /api/users/:id` - returns a specific users `id`. `username` and `email`
 
-* `GET /api/users/:user_id/posts` -returns all posts made by a user
+* `GET /api/users/:id/posts` -returns all posts made by a user
 
 * `POST /api/users` - creates a user
 
