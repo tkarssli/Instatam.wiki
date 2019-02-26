@@ -12,15 +12,15 @@
 
 * `GET /api/users` -returns `id`, `username` and `email` of each `User`
 
-* `GET /api/users/:user_id` - returns a specific users `id`. `username` and `email`
+* `GET /api/users/:id` - returns a specific users `id`. `username` and `email`
 
 * `GET /api/users/:user_id/posts` -returns all posts made by a user
 
 * `POST /api/users` - creates a user
 
-* `POST /api/users/:user_id/follows` - adds a follow
+* `POST /api/users/:id/follows` - adds a follow
 
-* `DELETE /api/users/:user_id/follows` - removes a follow
+* `DELETE /api/users/:id/follows` - removes a follow
 
 ## `session`
 
