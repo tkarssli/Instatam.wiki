@@ -6,8 +6,8 @@
                 id: 1,
                 username: "Tamir",
                 email: "tkarssli@gmail.com",
-                followerIds: [2],
                 followIds: [],
+                followedIds: [1],
                 postIds: [1],
                 commentIds: []
             },
@@ -15,8 +15,8 @@
                 id: 2,
                 username: "Dorotea",
                 email: "dorotea@gmail.com",
-                followUserIds: [],
-                followedUserIds: [1],
+                followIds: [],
+                followedIds: [1],
                 likedPostIds: [1],
                 postIds: [],
                 commentIds: [1]
@@ -27,7 +27,7 @@
                 id: 1,
                 description: "A picture of Tamir doing something super fun",
                 userId: 1,
-                likeUserIds: [2],
+                likeIds: [2],
                 commentIds: [1]
             }
 
