@@ -15,27 +15,20 @@
                 id: 2,
                 username: "Dorotea",
                 email: "dorotea@gmail.com",
-                followerIds: [],
-                followIds: [1],
+                followUserIds: [],
+                followedUserIds: [1],
+                likedPostIds: [1],
                 postIds: [],
                 commentIds: [1]
             }
         },
-        images: {
+        posts: {
             1: {
                 id: 1,
                 description: "A picture of Tamir doing something super fun",
                 userId: 1,
-                likeIds: [2],
+                likeUserIds: [2],
                 commentIds: [1]
-            }
-
-        },
-        likes: {
-            1: {
-                id: 1,
-                userId: 2,
-                postId: 1,
             }
 
         },
@@ -50,15 +43,6 @@
 
 
         },
-        follows: {
-            1: {
-                id: 1,
-                followeeId: 1,
-                followerId: 2
-            }
-
-        }
-
     },
     session: {
         { currentUserId: 25 }
