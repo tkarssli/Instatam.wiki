@@ -30,7 +30,7 @@
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 ### 7. Production README (3/08/2019, 0.5 days)
-### 8. Hashtags/Search (Bonus Feature)
+### 8. Hashtags/Search (Bonus Features)
 * Basic search feature allowing for images to be searched based on hashtags
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
