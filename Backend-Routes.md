@@ -56,9 +56,6 @@
 
 * `DELETE /api/comments` - removes a comment
 
-## `follows`
-
-
 
 
 
