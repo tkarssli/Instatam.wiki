@@ -12,9 +12,15 @@
 
 * `GET /api/users` -returns `id`, `username` and `email` of each `User`
 
-* `GET /api/users/:userId` - returns a specific users `id`. `username` and `email`
+* `GET /api/users/:user_id` - returns a specific users `id`. `username` and `email`
+
+* `GET /api/users/:user_id/posts` -returns all posts made by a user
 
 * `POST /api/users` - creates a user
+
+* `POST /api/users/:user_id/follows` - adds a follow
+
+* `DELETE /api/users/:user_id/follows` - removes a follow
 
 ## `session`
 
@@ -24,7 +30,7 @@
 
 ## `posts`
 
-* `GET /api/posts`  - returns relavant posts (filtered by data/params)
+* `GET /api/posts`  - returns relevant posts (filtered by data/params)
 
 * `GET /api/posts/:id` - returns a specific post
 
@@ -34,10 +40,7 @@
 
 * `DELETE /api/posts/:id` - removes a post
 
-
-## `likes`
-
-* `POST /api/likes` - adds a like
+* `POST /api/posts/:id/likes` - adds a like
 
 * `DELETE /api/likes` - removes a like
 
@@ -55,9 +58,7 @@
 
 ## `follows`
 
-* `POST /api/follows` - adds a follow
 
-* `DELETE /api/follows` - removes a follow
 
 
 
