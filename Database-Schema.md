@@ -24,6 +24,7 @@
 | `updated_at`    |    datetime   |            not null            |
 
 * `user_id` references `users` `id`
+* index on `user_id`
 
 ## `likes`
 | __column name__ | __data type__ |           __details__          |
