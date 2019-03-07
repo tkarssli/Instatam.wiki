@@ -42,7 +42,7 @@
 
 * `POST /api/posts/:id/likes` - adds a like
 
-* `DELETE /api/likes` - removes a like
+* `DELETE /api/posts/:id/likes` - removes a like
 
 ## `commments`
 
